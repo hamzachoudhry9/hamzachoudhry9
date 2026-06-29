@@ -25,22 +25,25 @@ MS Data Science @ ASU. Building ML systems, LLM agents, and data pipelines using
 
 ## Featured projects
 
-1) Adaptive LLM Stress Testing Agent (Mistral-7B, LLaMA-3-8B, RAG, UCB1)  
+1) Codebase Intelligence Agent (LangChain, LangGraph, ChromaDB, Ollama, MCP)  
+   https://github.com/hamzachoudhry9/codebase-intelligence-agent
+   
+2) Adaptive LLM Stress Testing Agent (Mistral-7B, LLaMA-3-8B, RAG, UCB1)  
    https://github.com/hamzachoudhry9/adaptive-llm-stress-testing
 
-2) Reasoning Capabilities in Discrete Diffusion Language Models  
+3) Reasoning Capabilities in Discrete Diffusion Language Models  
    https://github.com/hamzachoudhry9/Reasoning-Capabilities-in-Diffusion-LLMs-feature
 
-3) Collaborative Filtering Recommender System  
+4) Collaborative Filtering Recommender System  
    https://github.com/hamzachoudhry9/Collaborative-Filtering-Recommender-System
 
-4) Loan Approval Prediction (multi-model benchmarking)  
+5) Loan Approval Prediction (multi-model benchmarking)  
    https://github.com/hamzachoudhry9/loan-approval-multi-model-benchmarking
 
-5) Air Quality Analysis (EDA + hypothesis testing)  
+6) Air Quality Analysis (EDA + hypothesis testing)  
    https://github.com/hamzachoudhry9/Investigating-Air-Quality-Factors-and-Their-Impact-on-Human-Health
 
-6) Reddit SQL Analytics (relational modeling + analytical queries)  
+7) Reddit SQL Analytics (relational modeling + analytical queries)  
    https://github.com/hamzachoudhry9/reddit-postgres-analytics
 
 ## Connect
