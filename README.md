@@ -26,7 +26,7 @@ MS Data Science @ ASU. Building ML systems, LLM agents, and data pipelines using
 ## Featured projects
 
 1) Codebase Intelligence Agent (LangChain, LangGraph, ChromaDB, Ollama, MCP)  
-   https://github.com/hamzachoudhry9/codebase-intelligence-agent
+   https://github.com/hamzachoudhry9/codebase_intelligence_agent
    
 2) Adaptive LLM Stress Testing Agent (Mistral-7B, LLaMA-3-8B, RAG, UCB1)  
    https://github.com/hamzachoudhry9/adaptive-llm-stress-testing
