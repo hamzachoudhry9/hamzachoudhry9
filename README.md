@@ -37,7 +37,7 @@ MS Data Science @ ASU. Building ML systems, LLM agents, and data pipelines using
 4) Reasoning Capabilities in Discrete Diffusion Language Models  
    https://github.com/hamzachoudhry9/Reasoning-Capabilities-in-Diffusion-LLMs-feature
 
-5) Loan Approval Prediction (multi-model benchmarking)  
+5) Credit Decisioning & Profit Optimization  
    https://github.com/hamzachoudhry9/loan-approval-multi-model-benchmarking
 
 6) Air Quality Analysis (EDA + hypothesis testing)  
